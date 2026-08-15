@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Coffee Varieties</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="page-body" class="theme-light">
+    <h1 id="main-heading" class="title-text">Coffee Varieties</h1>
+    <p id="intro-paragraph" class="description-text">Coffee is a brewed drink prepared
+        from roasted coffee beans, the seeds of berries from certain Coffea species. There are
+        many different types of coffee beans grown around the world.</p>
+    <ul id="variety-list" class="list-container">
+        <li class="list-item">Arabica</li>
+        <li class="list-item">Robusta</li>
+        <li class="list-item">Liberica</li>
+        <li class="list-item">Excelsa</li>
+    </ul>
+    <button onclick="shuffleList()"
+        style="margin-top: 3rem; padding: 1rem 2.5rem; font-size: 1.125rem; font-weight: 600; color: #ffffff; background: #0f172a; border: none; border-radius: 99px; cursor: pointer; font-family: 'Inter', sans-serif; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.2); outline: none;">Shuffle
+        Varieties</button>
+
+    <script>
+        function shuffleList() {
+            const ul = document.getElementById('variety-list');
+            for (let i = ul.children.length; i >= 0; i--) {
+                ul.appendChild(ul.children[Math.random() * i | 0]);
+            }
+        }
+    </script>
+</body>
+
+</html>
